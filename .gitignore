@@ -1,0 +1,14 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Code Editor / IDE folders
+.vscode/
+.idea/
+*.swp
+
+# Optional: Ignore compiled CSS (only if using Sass/SCSS or Tailwind)
+# dist/
+# build/
+# *.css.map
