@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sizing Unit</title>
+    <style>
+       
+        *{
+            margin: 0;
+            padding: 0;
+            color: maroon;
+        }
+
+         html{
+            font-size: 12px;
+        }
+
+        .box{
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 1920px; */
+            width: 80vw;
+            height: 10vh;
+            margin: auto;
+            background-color: aquamarine;
+        }
+        .container{
+             box-sizing: border-box;
+            border: 2px solid black;
+            /* width: 1920px; */
+            width: 80vw;
+            margin:23px auto;
+            /* height: 80vh; */
+            min-height: 80vh;
+            font-size: 18px;
+            background-color: aquamarine;
+        }
+        .container div{
+            font-size: 2rem;
+            width: 50%;
+            border: 2px solid red;
+        }
+        .container > div > div{
+           width: 50%;
+           border: 2px solid black;
+
+        }
+        .mycont{
+            box-sizing: border-box;
+            border: 2px solid black;
+            background-color: burlywood;
+             margin:23px auto;
+            font-size: 22px;
+            /* width: 100vmin */
+            width: 80vw;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="box">
+        This is a Box
+    </div>
+    <div class="container">
+        <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate debitis iusto cupiditate aliquid. Aut, expedita voluptatum vel sequi ab repellat iusto libero fuga doloremque? Totam quisquam rem unde ipsam quaerat commodi facere nostrum quis obcaecati vitae, delectus maxime autem quibusdam, ab necessitatibus, culpa consequuntur. Amet placeat obcaecati voluptas! Sequi sed, sapiente optio pariatur vitae harum quibusdam!
+        <!-- lorem999 -->
+         <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat adipisci sunt quibusdam officiis laboriosam reprehenderit facere dolorum libero tempore maiores nesciunt deserunt saepe suscipit optio ut exercitationem assumenda, voluptas explicabo?
+         </div>
+        </div>
+        
+            
+    </div>
+    <div class="mycont">
+        I am Mirza
+    </div>
+</body>
+</html>

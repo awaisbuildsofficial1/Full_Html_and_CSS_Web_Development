@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semetic Tags</title>
+    <style>
+        /* ==========================================
+   1. RESET & BASE STYLES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+    
+    /* These three lines ensure the footer stays at the bottom */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================
+   2. HEADER & NAVIGATION
+   ========================================== */
+header {
+    background-color: #1e293b; /* Dark slate blue */
+    color: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #cbd5e1; /* Soft grey-blue text */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #38bdf8; /* Bright blue highlight on hover */
+}
+
+/* ==========================================
+   3. FOOTER
+   ========================================== */
+footer {
+    background-color: #0f172a; /* Slightly darker than header */
+    color: #94a3b8;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    
+    /* Pushes the footer to the bottom if content is short */
+    margin-top: auto; 
+}
+
+/* ==========================================
+   4. RESPONSIVE DESIGN
+   ========================================== */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}
+    </style>
+</head>
+<body>
+ <header>
+    <h1>Awais Mirza's Website</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Address</a></li>
+        </ul>
+    </nav>
+ </header>
+ <main>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti eum, voluptate nobis reprehenderit ratione officia tenetur est illum soluta ex fuga atque eaque asperiores amet dolor voluptatem error facere exercitationem. Minus nam ullam pariatur nisi voluptatum iusto doloribus, nobis natus sequi aut commodi quam quae fugit, rerum voluptates, quo magnam eos veniam incidunt quibusdam animi delectus necessitatibus deserunt. Officiis commodi, dolor quas delectus amet omnis voluptate, harum quibusdam quia odit, vel voluptatum? Cum fugit ratione aspernatur voluptatibus mollitia sequi beatae incidunt libero suscipit accusamus sed dolor corporis delectus quisquam corrupti, unde laudantium consequuntur, vero assumenda quaerat ducimus animi vel placeat.
+ </main>
+    <footer>
+        Copyright all right reserved 2026
+    </footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+    <style>
+        .red{
+            background-color: red;
+        }
+        #green{
+            background-color: green;
+        }
+
+        /* div > p{
+            color: white;
+            background-color: black;
+        } */
+        div article{
+            color: white;
+            background-color: black;
+        }
+        *{
+           margin: 0; 
+           padding: 0;
+        }
+        a:visited{
+            color: blue;
+        }
+        a:link{
+            color: yellow;
+        }
+        a:active{
+            background-color: red;
+        }
+        a:hover{
+           color: pink;
+        }
+    </style>
+</head>
+<body>
+    <div class="red">
+        i am a div
+    </div>
+    <div id="green">
+        i am another div
+        <!-- <p>i am a paragraph in div</p> -->
+         <article>
+            i am an article
+         </article>
+    </div>
+    <a href="https://youtube.com" target="_blank">Go to Google</a>
+    <a href="https://instagram.com">Instagram</a>
+</body>
+</html>

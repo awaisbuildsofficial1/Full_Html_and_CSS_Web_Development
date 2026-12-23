@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  3>4 
+  This is a paragraph tag &lt;p&gt;&lt;/p&gt; &and; this is &lt;pre&gt;&lt;/pre&gt; Tags
+
+  <pre>
+    Hello 
+
+         Programming makes the life intresting        to World
+  </pre>
+   &copy; All right copyright reserved of&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SIAWA FF
+
+   <blockquote cite="url-source">
+      Quotation type here.
+   </blockquote>
+   <h2>This is a java Guess game</h2>
+   <pre>
+   <code>
+import java.util.Random;
+import java.util.Scanner;
+import java.util.Random;
+class game{
+  private int systemNo;
+  private int userinput;
+  private int noToGuess;
+
+  public  game(){
+      Random random = new Random();
+      systemNo= random.nextInt(100)+1;
+  }
+  public void userinput(){
+      Scanner scanner=new Scanner(System.in);
+      System.out.println("Enter a Number for (0-100)");
+      userinput =scanner.nextInt();
+      noToGuess++;
+  }
+
+  public boolean isCorrectNumbere(){
+      if (userinput==systemNo){
+          System.out.format("Congratulations! You Guessed a Right Number.It was %d.\n You took %d attemps.%n" ,systemNo,noToGuess);
+          return true;
+      }else if (userinput<systemNo){
+          System.out.println("To low ...Try a Higher Number.");
+      }else {
+          System.out.println("To high...Try a Lower Number.");
+      }
+      return false;
+  }
+  public int getNoToGuess(){
+      return getNoToGuess();
+  }
+  public void setNoToGuess(){
+      noToGuess=noToGuess;
+  }
+}
+public class number_to_guess_game {
+  static void main(String[] args) {
+      game player = new game();
+      boolean isGameRunning =true;
+      System.out.println(" ---Welcome to Number Guess Game");
+      while (isGameRunning){
+          player.userinput();
+          if (player.isCorrectNumbere()){
+              isGameRunning=false;
+          }
+      }
+  }
+}
+
+   </code></pre>
+   
+</body>
+</html>

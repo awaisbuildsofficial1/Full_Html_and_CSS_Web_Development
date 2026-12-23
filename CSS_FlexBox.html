@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            display: flex;
+            height: 80vh;
+            /* justify-content: center; */
+            /* align-items: center; */
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+            flex-wrap:  wrap;
+            /* align-content:  flex-start; */
+            flex-flow: row wrap;
+            /* gap: 30px; */
+            /* row-gap: 500px;
+            column-gap: 100px; */
+            gap: 40px 40px;
+        }
+
+
+            .items{
+                /* flex-grow: 1; */
+                height: 92px;
+                width: 92px;
+                background-color: blueviolet;
+                /* margin: 5px; */
+                border: 2px solid black;
+            }
+        
+
+        .order1{
+            order: 1;
+        }
+        .order2{
+            order: 2;
+        }
+        .order3{
+            order: 3;
+        }
+
+        .Item1{
+            /* flex-grow: 1; */
+            /* flex-shrink: 2; */
+            align-self: flex-end;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items Item1">1</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+       
+    </div>
+</body>
+</html>
